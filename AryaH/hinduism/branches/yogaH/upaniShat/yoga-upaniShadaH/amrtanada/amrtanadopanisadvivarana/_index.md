@@ -1,0 +1,10 @@
++++
+title = "+अमृतनादोपनिषद्विवरण"
+unicode_script = "devanagari"
++++
+
+
+<details><summary>अमृतनादोपनिषद्विवरण - विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+ed. śāstrī mahādeva, Adyar library and research centre, Madras, 1920 ([Pramāṇa (`in.veda.upanisad.yoga.amrtanada!amrtanadopanisadvivarana`)](https://indike.org/pramana/in.veda.upanisad.yoga.amrtanada!amrtanadopanisadvivarana), Muktabodha Indological Research Institute, CC BY-NC 4.0; included with the Institute's permission (non-commercial, unaltered, credited)).
+</details>
