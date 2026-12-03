@@ -1,0 +1,10 @@
++++
+title = "+चन्द्रप्रभा"
+unicode_script = "devanagari"
++++
+
+
+<details><summary>चन्द्रप्रभा - विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+Chandraprabha (haimcoimudi); 1928 ([Pramāṇa (`in.jaina.post.sastra.vyakarana.haima.hemasabdacandrika!meghavijaya`)](https://indike.org/pramana/in.jaina.post.sastra.vyakarana.haima.hemasabdacandrika!meghavijaya), Scan of a printed edition hosted by the Internet Archive (archive.org); the ancient text is in the public domain; the edition's own matter (introduction, notes) may be under copyright — shown with attribution).
+</details>
