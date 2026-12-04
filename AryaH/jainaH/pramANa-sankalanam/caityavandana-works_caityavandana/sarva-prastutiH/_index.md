@@ -8,3 +8,8 @@ unicode_script = "devanagari"
 
 Shridevavandnam (chaityavandanam) Bhashyam; Jainānanda Printing Press; 1938 ([Pramāṇa (`in.jaina.post.vidhi.avasyaka.caityavandana-works.caityavandana`)](https://indike.org/pramana/in.jaina.post.vidhi.avasyaka.caityavandana-works.caityavandana), Scan of a printed edition hosted by the Internet Archive (archive.org); the ancient text is in the public domain; the edition's own matter (introduction, notes) may be under copyright — shown with attribution).
 </details>
+
+<details><summary>सङ्घाचारवृत्ति - विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+Shridevavandnam (chaityavandanam) Bhashyam; Jainānanda Printing Press; 1938 ([Pramāṇa (`in.jaina.post.vidhi.avasyaka.caityavandana-works.caityavandana!caityavandanabhasya-2!dharmaghosasuri`)](https://indike.org/pramana/in.jaina.post.vidhi.avasyaka.caityavandana-works.caityavandana!caityavandanabhasya-2!dharmaghosasuri), Scan of a printed edition hosted by the Internet Archive (archive.org); the ancient text is in the public domain; the edition's own matter (introduction, notes) may be under copyright — shown with attribution).
+</details>
