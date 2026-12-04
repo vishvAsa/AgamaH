@@ -27,3 +27,18 @@ Samkhya Tattva Kaumudi With Bharati Explanation Of Vachaspati Mishra By Kashinat
 
 Based on the ed. by Shiv Kumar and D.N. Bhargava (2 vols., Delhi 1990-1992) ([Pramāṇa (`in.darsana.samkhya.samkhyakarika!yuktidipika`)](https://indike.org/pramana/in.darsana.samkhya.samkhyakarika!yuktidipika), Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. <https://creativecommons.org/licenses/by-nc-sa/4.0/>).
 </details>
+
+<details><summary>साङ्ख्यतत्त्वविभाकरः - विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+Sāṃkhyatattvavibhākara ([Pramāṇa (`in.darsana.samkhya.samkhyakarika!samkhyatattvavibhakara`)](https://indike.org/pramana/in.darsana.samkhya.samkhyakarika!samkhyatattvavibhakara), CC BY-SA 4.0 (Wikisource transcription; the work itself is in the public domain)).
+</details>
+
+<details><summary>बोधभारती (तत्त्वकौमुदीटीका) - विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+Samkhya Tattva Kaumudi With Bharati Explanation Of Vachaspati Mishra By Kashinath Shastri 1888 Jain Prabhakar Press Kashi; ed. Kāśīnātha Śāstrī; Jainaprabhākara Press; 1888 ([Pramāṇa (`in.darsana.samkhya.samkhyakarika!tattvakaumudi!bodhabharati`)](https://indike.org/pramana/in.darsana.samkhya.samkhyakarika!tattvakaumudi!bodhabharati), Scan of a printed edition hosted by the Internet Archive (archive.org); the ancient text is in the public domain; the edition's own matter (introduction, notes) may be under copyright — shown with attribution).
+</details>
+
+<details><summary>बालरामः (विद्वत्तोषिणी) - विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+Sankhya Karika With Sankhya Tattva Kaumudi By Vachaspati Mishra By Ishwar Krishna Sanskrit Sankhya Philosophy Haridwar 1931 Swami Atma Swarupji; ed. Svāmī Ātmasvarūpa Udāsīna; Gujarātī Mudraṇayantrālaya; 1931 ([Pramāṇa (`in.darsana.samkhya.samkhyakarika!tattvakaumudi!vidvattosini`)](https://indike.org/pramana/in.darsana.samkhya.samkhyakarika!tattvakaumudi!vidvattosini), Scan of a printed edition hosted by the Internet Archive (archive.org); the ancient text is in the public domain; the edition's own matter (introduction, notes) may be under copyright — shown with attribution).
+</details>
