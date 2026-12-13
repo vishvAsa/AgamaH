@@ -2,6 +2,4 @@
 title = "Funerary Rites"
 
 +++
-See **deathbed rites**, **antyeshthi samskara**, and **shraddha**.  
-230  
-Friday
+See **deathbed rites**, **antyeshthi samskara**, and **shraddha**. [[P230]]

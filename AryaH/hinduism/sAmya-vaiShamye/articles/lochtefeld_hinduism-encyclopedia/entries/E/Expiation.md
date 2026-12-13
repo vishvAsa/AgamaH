@@ -2,6 +2,4 @@
 title = "Expiation"
 
 +++
-See **prayashchitta**.  
-224  
-Expiation
+See **prayashchitta**. [[P224]]

@@ -2,5 +2,4 @@
 title = "Yajnopavit"
 
 +++
-Another name for the **sacred thread**. See  
-**sacred thread**.
+Another name for the **sacred thread**. See **sacred thread**.

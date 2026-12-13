@@ -2,9 +2,4 @@
 title = "Pulaha"
 
 +++
-In Hindu mythology, one of the six **sons**  
-of **Brahma**, all of whom become great  
-sages. All are “mind-born,” meaning that  
-Brahma’s thoughts bring them into  
-being. The others are **Kratu**, **Angiras**,  
-**Pulastya**, **Marichi**, and **Atri**.
+In Hindu mythology, one of the six **sons** of **Brahma**, all of whom become great sages. All are “mind-born,” meaning that Brahma’s thoughts bring them into being. The others are **Kratu**, **Angiras**, **Pulastya**, **Marichi**, and **Atri**.

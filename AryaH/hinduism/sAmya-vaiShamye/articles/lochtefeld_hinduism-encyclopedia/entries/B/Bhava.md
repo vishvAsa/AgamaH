@@ -2,5 +2,4 @@
 title = "Bhava"
 
 +++
-(“being”) Epithet of the god **Shiva**.  
-See **Shiva**.
+(“being”) Epithet of the god **Shiva**. See **Shiva**.

@@ -2,5 +2,4 @@
 title = "Lotus"
 
 +++
-Flower with significant symbolism in  
-Hindu culture. See **Padma**.
+Flower with significant symbolism in Hindu culture. See **Padma**.

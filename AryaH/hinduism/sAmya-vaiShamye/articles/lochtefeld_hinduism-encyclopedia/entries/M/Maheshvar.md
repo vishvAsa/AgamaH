@@ -2,5 +2,4 @@
 title = "Maheshvar"
 
 +++
-(“Great Lord”) Epithet of the god **Shiva**.  
-See **Shiva**.
+(“Great Lord”) Epithet of the god **Shiva**. See **Shiva**.

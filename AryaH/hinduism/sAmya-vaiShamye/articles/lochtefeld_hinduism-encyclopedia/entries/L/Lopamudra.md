@@ -2,5 +2,4 @@
 title = "Lopamudra"
 
 +++
-In Hindu mythology, the wife of the  
-sage **Agastya**.
+In Hindu mythology, the wife of the sage **Agastya**.

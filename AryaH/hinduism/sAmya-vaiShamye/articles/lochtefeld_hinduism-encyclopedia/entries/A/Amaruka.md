@@ -2,5 +2,4 @@
 title = "Amaruka"
 
 +++
-Another name for the legendary poet  
-**Amaru**. See **Amaru**.
+Another name for the legendary poet **Amaru**. See **Amaru**.

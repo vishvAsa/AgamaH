@@ -2,5 +2,4 @@
 title = "Medicine"
 
 +++
-See **ayurveda**, **Charaka Samhita**, and  
-**Sushruta Samhita**.
+See **ayurveda**, **Charaka Samhita**, and **Sushruta Samhita**.

@@ -2,5 +2,4 @@
 title = "Janardana"
 
 +++
-(“exciting his devotees”) Epithet of the  
-god **Krishna**. See **Krishna**.
+(“exciting his devotees”) Epithet of the god **Krishna**. See **Krishna**.
