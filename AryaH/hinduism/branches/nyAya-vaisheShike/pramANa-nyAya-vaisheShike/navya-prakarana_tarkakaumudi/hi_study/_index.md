@@ -1,7 +1,8 @@
 +++
-title = "+तर्ककौमुदी (हिन्दी-आलोचनात्मक-अध्ययनम्)"
+title = "+हिन्दी-अध्ययनम् (लौगाक्षिभास्करकृत तर्ककौमुदी : एक आलोचनात्मक अध्ययन)"
 unicode_script = "devanagari"
+proofreader = ["Gemini 4 Hydrogen"]
+text_extraction_tools = ["drive 20261217"]
 +++
-> **TODO: Pending details** — paid-LLM proofreading pending for:
-> - `hi_study/ (5 files)` — paid/human Hindi+Sanskrit proofread pending across 00..04; see file top.
-> Remove when the pending pass is completed; details in each file.
+
+> **Source**: `vv-pdfs:AgamaH/nyAyaH/laugAxi-bhAskara_tarka-kaumudI_study_hi.pdf` (छत्रपति शाहू जी महाराज विश्वविद्यालय पीएच.डी. शोध-प्रबन्ध).
