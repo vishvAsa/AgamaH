@@ -4,11 +4,15 @@ unicode_script = "latin"
 +++
 > **Source**: `vv-pdfs:AgamaH/padoux_vAc-concept-of-the-word.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): English+Sanskrit proofread and section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): English+Sanskrit proofread and section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 Early Speculations about the Significance and the Powers of the Word
 The Tantric speculations and practices that will be considered in the following chapters are not, in India, something outlandish or strange, however unexpected or excessive they may appear to us in some respects. They emerged in a rich and ancient culture where, from the outset, so it seems, the Word was given a prominent position. Thus, before studying these speculations, the ancient notions on the subject should be first of all briefly reviewed. This preliminary survey may appear somewhat hurried and incomplete. But a deeper investigation would fill a whole volume, while this is meant only as a short preface to, or a kind of basic framework of, what will follow.

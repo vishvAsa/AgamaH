@@ -4,11 +4,15 @@ unicode_script = "latin"
 +++
 > **Source**: `vv-pdfs:AgamaH/goudriaan_ritual-and-speculation-in-early-tantrism.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): English+Sanskrit proofread and section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): English+Sanskrit proofread and section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 Richard H. Davis
 A proper Śaiva agama should stand on four feet (pada): the feet of knowledge (jñāna), ritual action (kriya), proper conduct (carya), and disciplinary practice (yoga). The jñānapada describes how the world is; it sets forth, in metaphysical and theological terms, the fundamental order of the universe as envisioned by Saiva-Siddhanta. The kriyāpāda prescribes how one should conduct oneself in that world, utilizing the most powerful and efficacious forms of action. (The other two sections, though necessary, clearly are subordinate to the first two.) And just as the feet of knowledge and ritual action are equally necessary to a complete, self-standing Agama, Śaiva texts insist that an aspirant who wishes to advance within the world of Śiva must exert himself both to know that world and to act properly and effectively within it.1

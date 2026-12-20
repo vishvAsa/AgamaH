@@ -4,11 +4,15 @@ unicode_script = "latin"
 +++
 > **Source**: `vv-pdfs:AgamaH/assmann_moses-the-egyptian.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): English proofread and section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): English proofread and section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 Abolishing the Mosaic Distinction: Religious Antagonism and Its Overcoming
 The discourse on Moses and Egypt started, or at least became intense and prominent, at the end of the seventeenth century. It was part of the project of the Enlightenment and formed what could be termed "the Protestant Enlightenment." Most of those who took a prominent part in this debate were Protestant Biblical scholars like Spencer, Marsham, and Cudworth or even bishops like Warburton, Berkeley, and Still- ingfleet. Reinhold started as a Jesuit and was converted to Protestant- ism by Superintendent Herder, whose book God is an answer to Jacobi's concept of Spinozism. The authors who wrote within the frame of the Moses/Egypt discourse confronted the constellation of Israel and Egypt as a powerful figure of memory and approached Egypt within this constellation. By doing so, they practiced cultural Erinnerungsarbeit in the Freudian sense. This distinguishes them from other authors who wrote about Egypt, especially the Hermeticists, who were not primarily concerned with Moses and monotheism and did not view Egypt as the subtext of the Bible. But the constellation of Israel and Egypt has proved very powerful and influential as a figure of cultural memory. This is shown by the simple fact that two of the leading minds on the twentieth-century intellectual scene, Thomas Mann and Sigmund Freud, made painstaking efforts to reconstruct and analyze this same constellation.

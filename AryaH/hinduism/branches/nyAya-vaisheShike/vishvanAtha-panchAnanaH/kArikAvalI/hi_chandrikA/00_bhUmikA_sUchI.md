@@ -4,11 +4,15 @@ unicode_script = "devanagari"
 +++
 > **Source**: `vv-pdfs:AgamaH/nyAyaH/kArikAvalI/muktAvalI_hi.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Sanskrit+Hindi proofread and section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Sanskrit+Hindi proofread and section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 संस्कृतविद्यापीठग्रन्थमालायाः सप्तनवतितमं पुष्पम्
 विश्वनाथपञ्चाननभट्टाचार्य्यविरचिता कारिकावली

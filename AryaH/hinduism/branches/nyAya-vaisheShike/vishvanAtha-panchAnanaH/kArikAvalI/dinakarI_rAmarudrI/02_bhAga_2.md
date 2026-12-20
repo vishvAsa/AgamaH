@@ -4,11 +4,15 @@ unicode_script = "devanagari"
 +++
 > **Source**: `vv-pdfs:AgamaH/nyAyaH/annambhaTTa-tarka-sangrahaH/dinakarI_rAmarudrI.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Sanskrit proofread and khanda/section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Sanskrit proofread and khanda/section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 ननु कार्यमा प्रति कालस्य निमित्तकारणत्वे किं मानमिति चेदत्राऽऽहुः । अद्य घटो भविष्यति, श्वः पटो भविता इत्यादिप्रत्ययेन तत्तत्कार्योत्पत्त्यधिकरणत्वेन कालो विषयी- क्रियते, तत्तदुत्पत्त्यधिकरणत्वेन व्यवहार विषयस्य तत्तदुत्पत्तिहेतुत्वनियमात् तदुत्पत्तिहेतु- त्वस्य तद्धेतुत्वव्याप्यत्वात् । एवं च तत्तत्कार्य विशेषं प्रति तत्तत्कालविशेषस्य हेतुत्वे सिद्धे 'यद्विशेषयोः -' इति व्याप्त्या कार्यमात्रे कालस्य हेतुतासिद्धिरिति । सा च हेतुता निमित्त- कारणतैव । न च कार्यमात्रे कालस्य हेतुत्वं न सम्भवति, स्वसमवेतद्वित्व पृथक्त्वसंयोग- विभागं प्रति कालस्य समवायिकारणत्वेन तद्भिन्नत्वघटितस्य निमित्तकारणत्वस्य तत्राऽभा- वादित्याचार्योक्तं शङ्कयम्, समवायसम्बन्धेन द्वित्वादिकं प्रति तस्य समवायिकारणत्वे- sपि कालिकसम्बन्धेन द्वित्वादिकार्य प्रति निमित्तकारणत्वस्याऽनपायात् । एवमेव कार्य मात्रे दिशोऽपि निमित्तकारणत्वं बोध्यम् । इति कालनिरूपणे काललक्षणकथनम् ॥
 मुक्तावल्यां तत्रेति । तत्र - काले । जगतामाश्रयो मत इति । कालः सर्ववा- निति प्रतीत्या सर्वाधिकरणत्वेन कालसिद्धिरिति भावः । नन्वेतादृशी प्रतीतिर्दिग्विषयिण्ये- वास्तु, अतिरिक्तकालकल्पने गौरवादिति न केवलमनया प्रतीत्या कालः सिद्धयति, परन्तु रामरुद्री ।

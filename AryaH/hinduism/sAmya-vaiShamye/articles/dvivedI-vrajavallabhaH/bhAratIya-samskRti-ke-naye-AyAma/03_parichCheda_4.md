@@ -4,11 +4,15 @@ unicode_script = "devanagari"
 +++
 > **Source**: `vv-pdfs:AgamaH/shaivaH/vraja-vallabha-dvivedI/bhAratIya-samskRti-ke-naye-AyAma.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Hindi+Sanskrit proofread and section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Hindi+Sanskrit proofread and section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 चतुर्थ परिच्छेद
 सुधारवादी आन्दोलन137

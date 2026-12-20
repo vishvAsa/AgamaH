@@ -4,11 +4,15 @@ unicode_script = "devanagari"
 +++
 > **Source**: `vv-pdfs:AgamaH/shaivaH/vraja-vallabha-dvivedI/bhAratIya-samskRti-ke-mUla-tattva.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Hindi+Sanskrit proofread and chapter headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Hindi+Sanskrit proofread and chapter headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 भारतीय संस्कृति के मूल तत्त्व
 ( संस्कार, वर्णाश्रम व्यवस्था, पुरुषार्थ-चतुष्टय)

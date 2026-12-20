@@ -4,11 +4,15 @@ unicode_script = "latin"
 +++
 > **Source**: `vv-pdfs:AgamaH/goudriaan_ritual-and-speculation-in-early-tantrism.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): English+Sanskrit proofread and section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): English+Sanskrit proofread and section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 Alexis Sanderson
 The most fundamental feature of the corpus of the Tantric Saiva scriptures is its division into two orders of texts: those teaching the cult of Śiva-these are the works known collectively as the Siddhanta1 or Siddhantaśästra2 and individually as the Siddhantas, 3 Siddhantaśāstras, 4 or Siddhantatantras5-and those teaching the cults of Tumburu, Bhairava, and various manifestations of the Goddess (Devi). Texts of the second kind claim superiority over those of the first. They see the Siddhanta as a general and exoteric revelation (sāmānyaśāstram), which they transcend as special or esoteric teachings (viseṣaśästram, rahasyaśāstram).

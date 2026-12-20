@@ -4,11 +4,15 @@ unicode_script = "latin"
 +++
 > **Source**: `vv-pdfs:AgamaH/goudriaan_ritual-and-speculation-in-early-tantrism.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): English+Sanskrit proofread and section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): English+Sanskrit proofread and section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 Raffaele Torella
 Perhaps no other doctrines in the history of Indian thought have made such a general-overwhelming and subtle-impact on contemporary philosophical schools as those of Dignaga, Dharma- kirti, and continuers-at least one of whom, Dharmottara, deserves to be mentioned.1 And this was not confined only to contemporary ones, as the work of these two masters compelled the opposing schools to carry out a general task of revision and rethinking, that was also to bear fruit much later-think for example of the develop- ment of the Navya Nyaya from the Nyaya, through Udayana.

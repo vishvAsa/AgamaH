@@ -4,11 +4,15 @@ unicode_script = "devanagari"
 +++
 > **Source**: `vv-pdfs:AgamaH/nyAyaH/aNNangarAchAryaH/chatuHshAstra-sAra-sudhA_tarka-shAstra-sarvasvam.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Sanskrit proofread and section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Sanskrit proofread and section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 श्रीरस्तु
 ॥ श्रीहस्तिशैलशिखरोज्वलपारिजाताय नमः ॥

@@ -5,7 +5,10 @@ unicode_script = "devanagari"
 
 > **Source**: `vv-pdfs:AgamaH/nyAyaH/annambhaTTa-tarka-sangrahaH/pAribhAShika-padArtha-sangrahaH.pdf` (कुरुगण्टि श्रीरामशास्त्री, *पारिभाषिकपदार्थसंग्रहः*, तर्कसङ्ग्रहसर्वस्वान्तर्गतः; Google Drive OCR + deterministic cleanup).
 
-> **TODO: Pending details** — paid-LLM proofreading pending (Sanskrit proofread, section headings, and OCR cleanup).
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (Sanskrit proofread, section headings, and OCR cleanup).
+</details>
 
 ## पारिभाषिकपदार्थसंग्रहः
 

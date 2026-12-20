@@ -4,11 +4,15 @@ unicode_script = "latin"
 +++
 > **Source**: `vv-pdfs:AgamaH/goudriaan_ritual-and-speculation-in-early-tantrism.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): English+Sanskrit proofread and section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): English+Sanskrit proofread and section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 Vrajavallabha Dviveda
 The title sentence is found in many Tantra texts with variant readings. The sentence "Having become a god, he attains the gods" is stated repeatedly in the first Brahmana of the fourth chapter in the Bṛhadaraṇyakopanisad. And also in the Satapathabrāhmaṇa, at the beginning of the section dealing with the ceremonies of the new moon and full moon, the sacrificer declares "Now from untruth I arrive at truth" (1.1.1.4) and at the end, "I am what really I am" (1.9.3.23). In the same context it is explained that "Human beings verily are untruth and gods are truth" (1.1.1.4). Thus the meaning of this becomes clear that having abandoned humanhood and assumed godhood, the sacrificer should engage in the oblations, sacrifice, and so on; and that, after the completion of the performance, the sacrificer should return to humanhood. There for this purpose, it is said only: "Verily he should speak truth only" (1.1.1.5) and nothing more. Is not the significance of all these statements that, having assumed the nature of one's own chosen god, one should propitiate gods! How then does a worshipper qualify to be of the nature of a god? As an answer to this inquiry the methods of the purification of the elements (bhūtaśuddhi) and of the installation of the breaths (prāṇapratiṣṭhā) clearly are visible in the scriptures.

@@ -4,11 +4,15 @@ unicode_script = "devanagari"
 +++
 > **Source**: `vv-pdfs:AgamaH/misc_darshanam/darshanodayaH.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Sanskrit proofread and prakarana headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Sanskrit proofread and prakarana headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 तथाच ज्ञानद्वयमस्ति सम्यज्ज्ञानं मिथ्याज्ञानमिति च । तत्र प्रथमेन द्वितीयस्य विनाशः न त्वर्थापह्नव इति भावः ॥
 अयमेवार्थः निरालम्बनवादरूपशून्यवादनिराकरणप्रकरणे शाबर भाष्यकुमारिलवार्तिकादिषु प्रपञ्चितः । अत्र सर्वत्रोक्तो मुख्यो निरासहेतु- रेषः — सुपरिनिश्चितः अबाधितः प्रत्यक्षप्रत्ययः सर्वप्रमाणज्येष्ठः विरुद्ध- सर्वप्रमाणानां नावकाशप्रदो भवतीति ॥

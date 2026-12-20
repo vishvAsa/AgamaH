@@ -4,11 +4,15 @@ unicode_script = "devanagari"
 +++
 > **Source**: `vv-pdfs:AgamaH/nyAyaH/annambhaTTa-tarka-sangrahaH/dinakarI_rAmarudrI.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Sanskrit proofread and khanda/section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Sanskrit proofread and khanda/section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 ( १ ) 'काङ्क्षया' इत्यपि पाठः । ( २ ) " प्रतियोग्याकाङ्क्षा' इत्यन्यत्र पाठः ।प्रत्यक्षखण्डे-
 समाप्तपुनरात्तस्वविचारः ।

@@ -4,11 +4,15 @@ unicode_script = "latin"
 +++
 > **Source**: `vv-pdfs:AgamaH/goudriaan_ritual-and-speculation-in-early-tantrism.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): English+Sanskrit proofread and section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): English+Sanskrit proofread and section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 Teun Goudriaan
 In the Svacchanda-Tantra (SvT), an important early Saiva Tantra, use is made of a sequence of terms derived from the root budh-, 'to awake, to become conscious or aware,' to express a gradation of the conscious subject's spiritual development. The nucleus of this chapter is a translation of SvT 11, 91-126, with the greater part of its commentary where the self's progressive awakening has been described in precise yet imaginative style against the background of the ritual of the great karma-destroying initiation.

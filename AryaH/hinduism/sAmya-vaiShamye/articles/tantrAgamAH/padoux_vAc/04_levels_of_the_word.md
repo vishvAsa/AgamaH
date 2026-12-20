@@ -4,11 +4,15 @@ unicode_script = "latin"
 +++
 > **Source**: `vv-pdfs:AgamaH/padoux_vAc-concept-of-the-word.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): English+Sanskrit proofread and section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): English+Sanskrit proofread and section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 The evolution of sound-energy may also, as we have seen, be described considering the Word as passing through four successive stages or levels, or more exactly, through three stages, from one primal, supreme condition somehow retained in sub sequent stages. Such evolution is parallel and analogous to the evolution we have just described, and it will be found again in connection with the phonematic emanation. But it may be examined separately so as to bring out its characteristic features. The theory of the four levels or stages of Speech, in addition to its main aspect, which is cosmological, (for it is also a description of how the universe emerges from and through the Word) has another, very valuable, aspect related to the philosophy of language.
 In fact, it is with one of the most eminent representatives of this philosophy, Bhartrhari (presumably about the middle of the fifth century A.D.),1 in the first book of the Vâkyapadïya ( VP), that one of the earliest formulations of the theory of the three stages of Speech (trayl väc) is to be found. This notion of the stages of Speech, and their names—pasyantï, the "visionary" speech, madhyamä, the "intermediate," and vai kharï, the "corporeal," which is articulated speech and sound as perceived by the ear—may possibly be earlier than Bhartrhari,

@@ -4,11 +4,15 @@ unicode_script = "latin"
 +++
 > **Source**: `vv-pdfs:AgamaH/goudriaan_ritual-and-speculation-in-early-tantrism.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): English+Sanskrit proofread and section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): English+Sanskrit proofread and section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 Minoru Hara
 Those who read the Pañcarthabhāṣya, which was written by Kaunḍinya as a commentary to the Pasupata-sutra, may soon be aware that the text is replete with the concepts and terminology peculiar to the Samkhya school of philosophy. Because the Pasupata- sūtra was primarily a manual of the rituals peculiar to Pasupata Śaivism, it was the task of Kaundinya to reinforce the sutras philo- sophically as well as theologically, so that the Pasupata school of Saivism might be well furnished with philosophical foundations. Although the date of Kaundinya is still uncertain, the main source he used for the philosophical foundation obviously was from the Samkhya school of thought, though we meet occasionally the concepts of Nyaya as well as Vaiseṣika.

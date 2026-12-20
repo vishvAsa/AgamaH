@@ -5,7 +5,10 @@ unicode_script = "devanagari"
 
 > **Source**: `vv-pdfs:AgamaH/nyAyaH/kArikAvalI/kaNThAbharaNam.pdf` (विश्वनाथन्यायपञ्चाननभट्टाचार्यप्रणीता कारिकावली देवीसहायमिश्रविरचित-कण्ठाभरणसहिता, निर्णयसागरमुद्रणालयः, 1928; Google Drive OCR + deterministic cleanup).
 
-> **TODO: Pending details** — paid-LLM proofreading pending (Sanskrit proofread, section headings, and OCR cleanup).
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (Sanskrit proofread, section headings, and OCR cleanup).
+</details>
 
 ## कण्ठाभरणम्
 

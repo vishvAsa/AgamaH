@@ -4,11 +4,15 @@ unicode_script = "devanagari"
 +++
 > **Source**: `vv-pdfs:AgamaH/misc_darshanam/darshanodayaH.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Sanskrit proofread and prakarana headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Sanskrit proofread and prakarana headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 दर्शनादयः
 ॥ अत्र कालनियतिसहकृतयैव कलया प्रकृतिमहदहंकारादीनां चतुर्विंशतिविधतत्त्वानां समुदयः । तत्र राजसाहङ्कारात् प्रवृत्तिशील- त्वयुक्तया कर्मेन्द्रियाणामुदय इति केषांचिदाशयो विशेषांशः । एव- मवकाशव्यूहनपचनसङ्ग्रहणधारणानि महाभूतकार्याणि । व्यूहनं नामा - वयवसंयोजनम् ॥

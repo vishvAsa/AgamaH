@@ -4,11 +4,15 @@ unicode_script = "latin"
 +++
 > **Source**: `vv-pdfs:AgamaH/padoux_vAc-concept-of-the-word.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): English+Sanskrit proofread and section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): English+Sanskrit proofread and section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 The Sixfold Course
 The sadadhvan, the sixfold pathway or the six courses,1 offers yet another picture of that cosmic evolution of the Word extending from the Godhead down to our world, a movement one can go back over by retracing the Word to its source. We shall find here the same hierarchies, principles, categories, mythic values, and material as before. Within this sixfold system, the arrangement of these various elements may differ from what we have seen. A greater or lesser importance may be given them (especially with respect to the divisions of the cosmos); they may operate differently (cosmogonically or for the liberation of the adept). In spite of such differences, however, they remain part and parcel of the same general pattern: we find the same mythical cosmos, the same conception of the universe and of the structure and place in the world of human beings. This cosmic and soteriological course is sixfold because it divides, on the side of the Word, into three ways: the ways of varnas, mantras, and padas, and, on the objective side, into three further ones: the ways of kaläs, tattvas, and bhuvanas. This arrangement in two series of three reflects, at least as far as Kashmirian Saivism is concerned, a hierarchical order going from the Word to the manifestation, from the highest to the lowest.

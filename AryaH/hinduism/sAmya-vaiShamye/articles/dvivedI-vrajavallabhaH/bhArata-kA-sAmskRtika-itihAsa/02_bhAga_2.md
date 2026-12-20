@@ -4,11 +4,15 @@ unicode_script = "devanagari"
 +++
 > **Source**: `vv-pdfs:AgamaH/shaivaH/vraja-vallabha-dvivedI/bhArata-kA-sAmskRtika-itihAsa.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Hindi proofread and chapter headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Hindi proofread and chapter headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 सांस्कृतिक राष्ट्रवाद
 गुजरात के चुनाव परिणामों ने "सांस्कृतिक राष्ट्रवाद " यह एक अच्छा शब्द दिया है। इसको हिन्दुत्व का पर्यायवाची मान कर इसका विरोध भी होने लगा है। राष्ट्रवाद के विरोधी इस कार्य को करें, यह तो स्वाभाविक ही है, किन्तु ये हिन्दुत्व के समर्थकों को भी यह समझाने में असफल होते- से लग रहे हैं कि सांस्कृतिक राष्ट्रवाद हिन्दुत्व का ही पर्यायवाची शब्द है और वे इन विरोधियों के आगे आतंकित से लगते हैं। हमें ऐसा लग रहा है कि राष्ट्रीयता का प्रतीक यह शब्द असमय में ही काल के गाल में न समा जाय। हिंसक आतंकवाद तो अर्धविक्षिप्त दुराग्रही मानवों की देन हो सकती है, किन्तु इस बौद्धिक आतंकवाद को फैलाने वाले कौन हैं ? मानवतावाद के नाम पर कश्मीर के समान गुजरात में भी अब यह अपना काम करने लगा है।

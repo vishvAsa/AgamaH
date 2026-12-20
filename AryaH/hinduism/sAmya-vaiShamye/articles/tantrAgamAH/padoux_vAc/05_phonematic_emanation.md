@@ -4,11 +4,15 @@ unicode_script = "latin"
 +++
 > **Source**: `vv-pdfs:AgamaH/padoux_vAc-concept-of-the-word.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): English+Sanskrit proofread and section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): English+Sanskrit proofread and section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 The Phonematic Emanation
 The movement through which the Word evolves from an unconditioned, supreme state down to the "gross" sound vibration as perceived in this world and which thereby brings about the gradual emergence of the cosmos, may finally be envisaged from yet another perspective, directly related to the Sanskrit phonemes (varnas).1 Each of these will then stand for a different moment in the gradual condensation and solidi fication of the energy of the Word, and will bring successively into existence each of the thirty-six ontic levels, the iaitvas, of which the entire manifestation consists.

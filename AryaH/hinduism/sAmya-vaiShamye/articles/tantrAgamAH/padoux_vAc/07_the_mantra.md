@@ -4,11 +4,15 @@ unicode_script = "latin"
 +++
 > **Source**: `vv-pdfs:AgamaH/padoux_vAc-concept-of-the-word.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): English+Sanskrit proofread and section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): English+Sanskrit proofread and section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 The Mantra
 Mantras are relevant to our study for the same reason as the sadadhvan: inasmuch as they are a form of metaphysically (and ritualistically) creative and effective speech and, especially, a means to take their user to the source of speech: to its primordial level, which is the Godhead. This is how we shall consider them in this chapter. Our inquiry being thus restricted is all the more justified by the fact that the subject—too often treated in fanciful and misleading ways—has given rise in recent years to some substantial publications. A large volume, notably, recently published in the U.S., explores the subject almost exhaustively; it constitutes the latest research in this field, and deals especially with the notion of mantra according to some Kashmirian Saiva works.1 It would be pointless to con sider here what has been said elsewhere, nor would it be useful to repeat here what I wrote on the subject in the early 1960s, in the first edition of this work. I shall therefore limit myself, in the following pages, to a few specific points of the "Kash mirian" theory of mantras, and to a few examples—also taken

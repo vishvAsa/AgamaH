@@ -4,11 +4,15 @@ unicode_script = "latin"
 +++
 > **Source**: `vv-pdfs:AgamaH/goudriaan_ritual-and-speculation-in-early-tantrism.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): English+Sanskrit proofread and section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): English+Sanskrit proofread and section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 Jan A. Schoterman
 Several Tantrically oriented schools and traditions have produced their own Upanisads, thus trying to gain more authority by linking their position with the hallowed śruti. This holds good as well for the sectarian worship of goddesses. We can point for instance to the Kālikā Upanisad, Durgā Up., and so forth. Generally speaking, these sectarian Upanisads are not very interesting; they tend to describe the mantra and ritual of the goddess in question in a conventional and more or less superficial way. Also the Kubjikā- mata produced its own Upanisad, called Kubjikā Upaniṣad (henceforth, KuUp), and the goddess Kubjikā indeed is mentioned frequently in it. But on closer inspection this Upanisad is not what it might seem to be at first sight; on the contrary, the KuUp (which also, by the way, is much bigger than some other later Upanisads), turns out to contain, mixed up with the kind of material we might expect in a text of Kubjikā esoterism, a quite different original kernel. The purpose of this chapter is to show the hybrid character of the KuUp by means of a preliminary analytic survey of its contents.

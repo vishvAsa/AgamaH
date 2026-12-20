@@ -4,7 +4,10 @@ title = "तर्कशास्त्रनिरूपणम् (अण्ण
 
 > **Source**: `vv-pdfs:AgamaH/nyAyaH/aNNangarAchAryaH/tarka-shAstra-nirUpaNam.pdf` (P. B. Annangaracharya, *A Thesis on Tarka Sastra / तर्कशास्त्रनिरूपणम्*, 1934; Google Drive OCR + deterministic cleanup).
 
-> **TODO: Pending details** — paid-LLM proofreading pending (English+Sanskrit proofread, chapter headings, and OCR cleanup).
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (English+Sanskrit proofread, chapter headings, and OCR cleanup).
+</details>
 
 ## तर्कशास्त्रनिरूपणम्
 

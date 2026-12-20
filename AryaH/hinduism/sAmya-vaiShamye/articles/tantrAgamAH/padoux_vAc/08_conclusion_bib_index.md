@@ -4,11 +4,15 @@ unicode_script = "latin"
 +++
 > **Source**: `vv-pdfs:AgamaH/padoux_vAc-concept-of-the-word.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): English+Sanskrit proofread and section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): English+Sanskrit proofread and section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 Conclusion
 The all-powerful activity of the Word, some aspects of which, (such as described more especially in the Kashmirian non dualistic Saiva texts) have been examined in the course of this study, have appeared as both human and cosmic, and as always associated with a twofold movement of expansion and contraction, with a kind of eternal pulsation that is the very life of the Word-Energy. In its highest aspect, it is the "vibration" (spanda) that is the essence of the Absolute. On a somewhat lower plane, it is the movement that brings forth and dissolves the worlds, the constant change and recurrence characteristic of every form of existence. But whatever the level, it is always the same pulsation. The Word, thus, which is creative autonomy, pure freedom, and which, in essence, never loses this pristine perfection, for it is the eternal origin (not the temporal beginning) of everything, becomes self-limited, brings the empirical world into existence, becomes the human language, a source of error and bondage. But the Word is also the source of liberation, since it is animated by a twofold movement; since the all-pervading reality is hidden to the ignorant, while the initiate is able to "recognize" it under the veil of "conventions"; and since he will be all the more successful in his attempt if he makes use of mantras, that is, of linguistic elements situated on the outer limit of language, and within which abide, con densed and supremely effective, all the powers of the Word, and especially its salvific potency.

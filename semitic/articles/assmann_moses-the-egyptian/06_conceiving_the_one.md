@@ -4,11 +4,15 @@ unicode_script = "latin"
 +++
 > **Source**: `vv-pdfs:AgamaH/assmann_moses-the-egyptian.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): English proofread and section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): English proofread and section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 Conceiving the One in Ancient Egyptian Traditions
 The story of Moses the Egyptian is a story of religious confrontation and the overcoming of it. The name of Moses is associated with a counter-re- ligion that defined its identity in contradistinction to Egyptian "idola- try." Making Moses an Egyptian amounts to abolishing this defining opposition. Tracing Moses and his message back to Egypt means leaving the realm of "revealed" or "positive" religion and entering the realm of lumen naturale: experience, reason, tradition, and wisdom. Starting in Hellenism and continuing through modernity up to Freud, the Mosaic project was interpreted as the claim for unity: there is but one God, the invisible source of all. The counter-religious antagonism was always con- structed in terms of unity and plurality. Moses and the One against Egypt and the Many. The discourse on Moses the Egyptian aimed at disman- tling this barrier. It traced the idea of unity back to Egypt.
