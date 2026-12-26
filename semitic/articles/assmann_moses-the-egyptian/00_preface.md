@@ -32,7 +32,7 @@ CAMBRIDGE, MASSACHUSETTS
 LONDON, ENGLAND
 This book has been digitally reprinted. The content remains
 identical to that of previous printings.
-Copyright © 1997 by the President and Fellows of Harvard College All rights reserved
+
 Printed in the United States of America
 First Harvard University Press paperback edition, 1998
 Library of Congress Cataloging-in-Publication Data
@@ -41,10 +41,7 @@ Moses the Egyptian: the memory of Egypt in western monotheism /
 Jan Assmann.
 p. cm.
 Includes bibliographical references and index. ISBN 0-674-58738-3 (cloth)
-ISBN 0-674-58739-1 (pbk.)
-1. Moses (Biblical leader) 2. Egypt-Religion. 3. Monotheism-History of doctrines. I. Title. BS580, M6A79 1997
-222'.1'092-dc21
-96-51600
+
 To Moshe Barasch
 Contents
 Preface
